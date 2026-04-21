@@ -1,0 +1,70 @@
+/* =========================
+   CONFIG GENERAL
+========================= */
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #0a2a88, #1e90ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+}
+
+/* =========================
+   TEXTO
+========================= */
+#mensaje {
+  font-size: 3em;
+  text-align: center;
+  z-index: 2;
+  text-shadow: 0 0 20px rgba(255,255,255,0.9);
+}
+
+#firma {
+  font-size: 1.8em;
+  margin-top: 20px;
+  opacity: 0;
+  transition: 2s;
+  z-index: 2;
+}
+
+/* =========================
+   MARIPOSAS REALISTAS 🦋
+========================= */
+.mariposa-real {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+
+  /* GIF con alas moviéndose */
+  background-image: url("https://media.giphy.com/media/3oEjI6SIIHBdRxXI40/giphy.gif");
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  pointer-events: none;
+
+  animation: volarReal linear infinite;
+}
+
+/* Movimiento natural */
+@keyframes volarReal {
+  0% {
+    transform: translate(0px, 0px) scale(0.8) rotate(0deg);
+  }
+  25% {
+    transform: translate(80px, -120px) scale(1) rotate(10deg);
+  }
+  50% {
+    transform: translate(160px, -200px) scale(1.1) rotate(-10deg);
+  }
+  75% {
+    transform: translate(80px, -100px) scale(1) rotate(5deg);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(0.8) rotate(0deg);
+  }
+}
